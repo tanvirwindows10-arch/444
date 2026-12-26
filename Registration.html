@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen flex items-center justify-center bg-gray-100">
+
+    <div class="bg-yellow-300 p-8 rounded-2xl shadow-lg w-80">
+
+        <h2 class="text-center text-2xl font-bold
+        text-pink-600 bg-green-400 rounded-full py-2 mb-8">
+            Registration Form
+        </h2>
+
+        <form id="registerForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your user name"
+                class="w-full p-3 mb-4 rounded-xl border border-gray-400 outline-none"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your Gmail"
+                class="w-full p-3 mb-4 rounded-xl border border-gray-400 outline-none"
+                required
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your password"
+                class="w-full p-3 mb-5 rounded-xl border border-gray-400 outline-none"
+                required
+            >
+
+            <button
+                type="submit"
+                class="w-full bg-sky-400 text-white text-xl
+                py-2 rounded-xl hover:bg-sky-500">
+                Registration
+            </button>
+
+        </form>
+
+        <p class="text-center mt-5 text-gray-600">OR</p>
+
+        <p class="text-center mt-2">
+            Already have an account?
+            <a href="login.html" class="text-blue-700 font-bold">
+                Login
+            </a>
+        </p>
+
+    </div>
+
+    <script src="new.js"></script>
+
+</body>
+</html>
